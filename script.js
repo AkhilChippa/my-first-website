@@ -1,3 +1,3 @@
 function showMessage() {
-    alert("Keep going Akhil 💪 You will become a developer!");
+    alert("🔥 Welcome Akhil! Your website is live!");
 }

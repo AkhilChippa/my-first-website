@@ -1,17 +1,25 @@
 body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #1e3c72, #2a5298);
+    color: white;
     text-align: center;
-    font-family: Arial;
-    background-color: #f4f4f4;
+    margin-top: 100px;
 }
 
 h1 {
-    color: #333;
+    font-size: 40px;
 }
 
 button {
-    padding: 10px 20px;
-    background-color: blue;
-    color: white;
+    background-color: #ff9800;
     border: none;
+    padding: 12px 25px;
+    font-size: 18px;
+    color: white;
+    border-radius: 5px;
     cursor: pointer;
+}
+
+button:hover {
+    background-color: #e68900;
 }
